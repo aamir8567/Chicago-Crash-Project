@@ -1,0 +1,34 @@
+# Raw and generated data: never commit (download from the sources in README)
+data/
+raw/
+*.csv
+*.json.gz
+*.zip
+*.parquet
+!docs/**/*.csv
+
+# Weather and other API downloads
+weather*.json
+
+# Databricks CLI / bundles
+.databricks/
+.bundle/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+.databrickscfg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
